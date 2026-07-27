@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-honeydew text-navy font-sans antialiased;
+  }
+}
+
+/* Custom Scrollbar for better aesthetic */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F1FAEE; 
+}
+::-webkit-scrollbar-thumb {
+  background: #A8DADC; 
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #457B9D; 
+}
